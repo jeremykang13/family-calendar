@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF7F0">
+  <title>우리집 육아 캘린더</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1 id="title">오늘</h1>
+      <span id="save-state" class="save-state" role="status" aria-live="polite"></span>
+      <button id="btn-settings" class="icon-btn" type="button" aria-label="설정">⚙️</button>
+    </header>
+    <div id="mode-banner" class="mode-banner" hidden></div>
+    <main id="view" tabindex="-1"></main>
+    <nav class="tabbar" id="tabbar" aria-label="주요 화면"></nav>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <noscript>이 앱은 JavaScript가 필요해요.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

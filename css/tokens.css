@@ -1,0 +1,38 @@
+/* 디자인 값은 여기 한 곳에서만 바꾼다. 시안이 나오면 이 파일 값만 맞춘다. */
+:root {
+  --bg: #FBF7F0;
+  --surface: #FFFFFF;
+  --surface-2: #F4EEE4;
+  --text: #4A3F38;
+  --muted: #6F6359;
+  --line: #E7DDD0;
+  --primary: #5A4A3F;
+  --primary-text: #FFFFFF;
+  --focus: #2F6FB5;
+  --danger: #B4412F;
+
+  /* 영역별 색: --c-* 는 막대·점(글자 아님), --t-* 는 연한 배경. 글자는 항상 --text. */
+  --c-home: #E3B341;     --t-home: #FBF1D3;
+  --c-private: #8E7CC3;  --t-private: #ECE7F7;
+  --c-meal: #6BAA75;     --t-meal: #E2F1E4;
+  --c-outing: #5FA8D3;   --t-outing: #DEEEF8;
+  --c-shopping: #E8806B; --t-shopping: #FBE4DE;
+
+  /* 작성자 배지: 영역 색과 헷갈리지 않는 중립 톤 */
+  --wife-bg: #E9E1DA;    --wife-fg: #5E4B3E;
+  --husband-bg: #DDE2E6; --husband-fg: #3E4C59;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --gap: 12px;
+  --tap: 44px;
+  --shadow: 0 1px 3px rgba(74, 63, 56, 0.12);
+  --font: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --tabbar-h: 64px;
+}
+
+.cat-home { --c: var(--c-home); --t: var(--t-home); }
+.cat-private { --c: var(--c-private); --t: var(--t-private); }
+.cat-meal { --c: var(--c-meal); --t: var(--t-meal); }
+.cat-outing { --c: var(--c-outing); --t: var(--t-outing); }
+.cat-shopping { --c: var(--c-shopping); --t: var(--t-shopping); }
